@@ -52,6 +52,12 @@
       <td><b>Лабораторная работа № 3</b></td>
       <td align="center"><a href="./Lab3/">Открыть папку</a></td>
     </tr>
+    <tr>
+      <td align="center"><code>4</code></td>
+      <td><b>Лабораторная работа № 4</b></td>
+      <td align="center"><a href="./Lab4/">Открыть папку</a></td>
+    </tr>
+
   </tbody>
 </table>
 
