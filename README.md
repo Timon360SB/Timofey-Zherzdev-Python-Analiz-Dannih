@@ -40,7 +40,7 @@
     <tr>
       <td align="center"><code>2</code></td>
       <td><b>Лабораторная работа № 2</b></td>
-      <td align="center"><a href="./Lab%202/">Открыть папку</a></td>
+      <td align="center"><a href="./Lab2/">Открыть папку</a></td>
     </tr>
     <tr>
       <td align="center"><code>2.1</code></td>
