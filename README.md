@@ -57,6 +57,21 @@
       <td><b>Лабораторная работа № 4</b></td>
       <td align="center"><a href="./Lab4/">Открыть папку</a></td>
     </tr>
+    <tr>
+      <td align="center"><code>4</code></td>
+      <td><b>Лабораторная работа № 5</b></td>
+      <td align="center"><a href="./Lab5/">Открыть папку</a></td>
+    </tr>
+    <tr>
+      <td align="center"><code>4</code></td>
+      <td><b>Лабораторная работа № 6</b></td>
+      <td align="center"><a href="./Lab6/">Открыть папку</a></td>
+    </tr>
+    <tr>
+      <td align="center"><code>4</code></td>
+      <td><b>Лабораторная работа № 7</b></td>
+      <td align="center"><a href="./Lab7/">Открыть папку</a></td>
+    </tr>
 
   </tbody>
 </table>
